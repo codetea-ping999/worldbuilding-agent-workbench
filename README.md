@@ -2,7 +2,7 @@
 
 A reviewed catalog of 16 worldbuilding tool candidates across environment design, nature, characters, and creative workflows. Connect a few suitable pieces rather than blindly installing all of them.
 
-[日本語](README.ja.md) • [Detailed source catalog](docs/SOURCES.md) • [Acceptance gates](docs/VALIDATION.md)
+[日本語](README.ja.md) • [Detailed source catalog](docs/SOURCES.md) • [Acceptance gates](docs/VALIDATION.md) • [Cinematic lighting case study](docs/CINEMATIC_LIGHTING.md)
 
 **Status:** public upstream metadata and pinned README inspection only. One original URL (scottstts/NeDO) returned 404; its same-owner NeDO-Web-Sim project is cataloged as a candidate, not a confirmed rename. No upstream software was installed, executed, downloaded as a package, or integrated. This repository redistributes no upstream implementation, model, clip, recording, skill or asset.
 

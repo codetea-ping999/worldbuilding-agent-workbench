@@ -2,7 +2,7 @@
 
 世界構築・自然・キャラクター・クリエイティブの16候補を、全部導入するのでなく選べる形にまとめた調査キットです。
 
-[English](README.md) • [固定SHAと用途詳細](docs/SOURCES.md) • [検証基準](docs/VALIDATION.md)
+[English](README.md) • [固定SHAと用途詳細](docs/SOURCES.md) • [検証基準](docs/VALIDATION.md) • [都市映像・後処理の事例研究](docs/CINEMATIC_LIGHTING.md)
 
 **確認範囲：上流の公開メタデータ・固定コミットのREADME。** 提示された scottstts/NeDO は404。同作者の NeDO-Web-Sim を関連候補として記録し、改名とは断定していません。上流の実行・インストール・統合・性能実測は未実施。第三者コード・スキル・素材・モデル・音源は同梱しません。
 
